@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend1
+*.mp4
+frames*/
+blender_anim*/
+.env
