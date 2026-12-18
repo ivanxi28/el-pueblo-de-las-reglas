@@ -1,0 +1,930 @@
+{
+ "episode": "ep3",
+ "title": "Prohibido silbar de noche",
+ "blocks": [
+  {
+   "block": 1,
+   "part": 1,
+   "vo_line": "En este pueblo está prohibido silbar de noche. Porque si silbas después de que se ponga el sol, desde la montaña te contesta el Silbón.",
+   "words": 25,
+   "dur_s": 9.6,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Silbon"
+   ],
+   "expr": "angry",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b01_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 46
+    },
+    {
+     "shot": "b01_s2",
+     "size": "MCU",
+     "subject": "Silbon",
+     "desc": "Plano medio corto · Silbon · plaza",
+     "frames": 46
+    },
+    {
+     "shot": "b01_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 46
+    },
+    {
+     "shot": "b01_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza",
+     "frames": 46
+    },
+    {
+     "shot": "b01_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 46
+    }
+   ]
+  },
+  {
+   "block": 2,
+   "part": 1,
+   "vo_line": "Y cada vez que contesta, suena un poco más cerca. Las teteras del pueblo no tienen pito. Los pájaros enjaulados se tapan por la noche.",
+   "words": 25,
+   "dur_s": 10.4,
+   "scene": "props",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b02_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · props",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · props",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · props",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · props",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · props",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 3,
+   "part": 1,
+   "vo_line": "Y el árbitro del equipo de fútbol pita con una campanita. Perdemos mucho. Pero yo puedo oír al Silbón cuando nadie más le oye.",
+   "words": 24,
+   "dur_s": 10.1,
+   "scene": "props",
+   "chars": [
+    "Teo",
+    "Silbon"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b03_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · props",
+     "frames": 49
+    },
+    {
+     "shot": "b03_s2",
+     "size": "MS",
+     "subject": "Silbon",
+     "desc": "Plano medio · Silbon · props",
+     "frames": 49
+    },
+    {
+     "shot": "b03_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · props",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · props",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · props",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 4,
+   "part": 1,
+   "vo_line": "Lo oigo todas las noches, muy bajito. Y no suena a monstruo. Suena a alguien… ensayando.",
+   "words": 16,
+   "dur_s": 8.6,
+   "scene": "mountain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b04_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · mountain",
+     "frames": 42
+    },
+    {
+     "shot": "b04_s2",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · mountain",
+     "frames": 41
+    },
+    {
+     "shot": "b04_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · mountain",
+     "frames": 41
+    },
+    {
+     "shot": "b04_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · mountain",
+     "frames": 41
+    },
+    {
+     "shot": "b04_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · mountain",
+     "frames": 41
+    }
+   ]
+  },
+  {
+   "block": 5,
+   "part": 1,
+   "vo_line": "La abuela Remedios dice que de noche el aire frío se queda abajo, pegado al suelo, y el sonido rebota en el caliente de arriba como en un techo.",
+   "words": 29,
+   "dur_s": 10.3,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b05_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b05_s2",
+     "size": "MCU",
+     "subject": "Abuela",
+     "desc": "Plano medio corto · Abuela · town",
+     "frames": 50
+    },
+    {
+     "shot": "b05_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 49
+    },
+    {
+     "shot": "b05_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · town",
+     "frames": 49
+    },
+    {
+     "shot": "b05_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 49
+    }
+   ]
+  },
+  {
+   "block": 6,
+   "part": 1,
+   "vo_line": "Por eso un silbido de la plaza llega hasta la montaña. Y uno de la montaña llega hasta tu cama. Lola no sabe silbar.",
+   "words": 24,
+   "dur_s": 10.4,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b06_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s2",
+     "size": "CU",
+     "subject": "Lola",
+     "desc": "Primer plano · Lola · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 7,
+   "part": 1,
+   "vo_line": "Lo ha intentado mil veces. Solo le sale aire y alguna gota.",
+   "words": 12,
+   "dur_s": 5.2,
+   "scene": "plaza",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b07_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plaza",
+     "frames": 25
+    },
+    {
+     "shot": "b07_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 25
+    },
+    {
+     "shot": "b07_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plaza",
+     "frames": 25
+    },
+    {
+     "shot": "b07_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 25
+    },
+    {
+     "shot": "b07_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 25
+    }
+   ]
+  },
+  {
+   "block": 8,
+   "part": 1,
+   "vo_line": "Así que le construí un órgano de silbidos: veinte tubos de caña, cortados de más largo a más corto, y un fuelle hecho con la bolsa de agua caliente del abuelo.",
+   "words": 31,
+   "dur_s": 11.2,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Nico"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b08_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b08_s2",
+     "size": "WS",
+     "subject": "Nico",
+     "desc": "Plano general · Nico · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b08_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b08_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b08_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 53
+    }
+   ]
+  },
+  {
+   "block": 9,
+   "part": 1,
+   "vo_line": "Sopla y suena una melodía entera. El alcalde Ordóñez lo oyó y se le iluminaron los ojos. \"Primer Concurso Nacional de Silbido.\"",
+   "words": 22,
+   "dur_s": 11.3,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b09_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 55
+    },
+    {
+     "shot": "b09_s2",
+     "size": "MCU",
+     "subject": "Alcalde",
+     "desc": "Plano medio corto · Alcalde · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 54
+    }
+   ]
+  },
+  {
+   "block": 10,
+   "part": 1,
+   "vo_line": "Premio: mil euros. Saldría en la tele. Solo había un problema: lo programó a medianoche, \"para que haya más ambiente\".",
+   "words": 20,
+   "dur_s": 9.4,
+   "scene": "plaza",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b10_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 46
+    },
+    {
+     "shot": "b10_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 45
+    },
+    {
+     "shot": "b10_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 45
+    },
+    {
+     "shot": "b10_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 45
+    },
+    {
+     "shot": "b10_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 45
+    }
+   ]
+  },
+  {
+   "block": 11,
+   "part": 1,
+   "vo_line": "La abuela soltó el ganchillo. \"Teo, ¿y si el Silbón no viene a por nadie? ¿Y si viene a contestar?\"",
+   "words": 20,
+   "dur_s": 8.0,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Abuela",
+    "Silbon"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": true,
+   "shots": [
+    {
+     "shot": "b11_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plaza",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s2",
+     "size": "MS",
+     "subject": "Abuela",
+     "desc": "Plano medio · Abuela · plaza",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plaza",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s4",
+     "size": "CU",
+     "subject": "Abuela",
+     "desc": "Primer plano · Abuela · plaza",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 38
+    }
+   ]
+  },
+  {
+   "block": 12,
+   "part": 2,
+   "vo_line": "Parte dos. Medianoche, concurso de silbido, y la montaña escuchando.",
+   "words": 10,
+   "dur_s": 7.1,
+   "scene": "plaza",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": true,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b12_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 57
+    },
+    {
+     "shot": "b12_s2",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 57
+    },
+    {
+     "shot": "b12_s3",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 56
+    }
+   ]
+  },
+  {
+   "block": 13,
+   "part": 2,
+   "vo_line": "Medianoche. Cuarenta concursantes. Lola salió la primera con su órgano. Y sonó precioso. Tan bien que llegaría a la montaña. Y la montaña contestó.",
+   "words": 24,
+   "dur_s": 13.6,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Lola",
+    "Nico"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b13_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 66
+    },
+    {
+     "shot": "b13_s2",
+     "size": "MCU",
+     "subject": "Lola",
+     "desc": "Plano medio corto · Lola · plaza",
+     "frames": 65
+    },
+    {
+     "shot": "b13_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 65
+    },
+    {
+     "shot": "b13_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza",
+     "frames": 65
+    },
+    {
+     "shot": "b13_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 65
+    }
+   ]
+  },
+  {
+   "block": 14,
+   "part": 2,
+   "vo_line": "Un silbido, enorme, desafinadísimo. La gente corrió a esconderse debajo de las mesas. Pasos. Cada vez más cerca. Entró en la plaza. Tres metros.",
+   "words": 24,
+   "dur_s": 13.1,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Silbon",
+    "Polvora"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b14_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 63
+    },
+    {
+     "shot": "b14_s2",
+     "size": "CU",
+     "subject": "Silbon",
+     "desc": "Primer plano · Silbon · plaza",
+     "frames": 63
+    },
+    {
+     "shot": "b14_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 63
+    },
+    {
+     "shot": "b14_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 63
+    },
+    {
+     "shot": "b14_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 62
+    }
+   ]
+  },
+  {
+   "block": 15,
+   "part": 2,
+   "vo_line": "Capa negra. Sombrero de ala ancha. Se plantó en el escenario. Y se inscribió en el concurso. Llevaba cien años practicando solo en la montaña.",
+   "words": 25,
+   "dur_s": 12.7,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Silbon"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b15_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plaza",
+     "frames": 61
+    },
+    {
+     "shot": "b15_s2",
+     "size": "MS",
+     "subject": "Silbon",
+     "desc": "Plano medio · Silbon · plaza",
+     "frames": 61
+    },
+    {
+     "shot": "b15_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plaza",
+     "frames": 61
+    },
+    {
+     "shot": "b15_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 61
+    },
+    {
+     "shot": "b15_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 61
+    }
+   ]
+  },
+  {
+   "block": 16,
+   "part": 2,
+   "vo_line": "Cien años esperando que alguien le dejara competir. Silbó su canción. Era horrible. Todos los perros del pueblo aullaron a la vez.",
+   "words": 22,
+   "dur_s": 10.3,
+   "scene": "props",
+   "chars": [
+    "Teo",
+    "Bombilla"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b16_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · props",
+     "frames": 50
+    },
+    {
+     "shot": "b16_s2",
+     "size": "WS",
+     "subject": "Bombilla",
+     "desc": "Plano general · Bombilla · props",
+     "frames": 50
+    },
+    {
+     "shot": "b16_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · props",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · props",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · props",
+     "frames": 49
+    }
+   ]
+  },
+  {
+   "block": 17,
+   "part": 2,
+   "vo_line": "El jurado, que era el alcalde temblando, le dio el primer premio. Por unanimidad. Por si acaso. Ahora el Silbón vive en el pueblo.",
+   "words": 24,
+   "dur_s": 10.5,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin",
+    "Silbon"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b17_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b17_s2",
+     "size": "MCU",
+     "subject": "Alcalde",
+     "desc": "Plano medio corto · Alcalde · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b17_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b17_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza",
+     "frames": 50
+    },
+    {
+     "shot": "b17_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 18,
+   "part": 2,
+   "vo_line": "Lola le da clases. Y cada noche ensaya debajo de mi ventana. Sigue siendo horrible. Pero ya no da miedo. Bueno. Un poco.",
+   "words": 23,
+   "dur_s": 10.6,
+   "scene": "plaza",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b18_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b18_s2",
+     "size": "CU",
+     "subject": "Lola",
+     "desc": "Primer plano · Lola · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b18_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b18_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza",
+     "frames": 51
+    },
+    {
+     "shot": "b18_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza",
+     "frames": 50
+    }
+   ]
+  }
+ ]
+}
