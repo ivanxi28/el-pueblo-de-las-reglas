@@ -1,0 +1,1077 @@
+{
+ "episode": "ep5",
+ "title": "Prohibido mover las piedras que caminan",
+ "blocks": [
+  {
+   "block": 1,
+   "part": 1,
+   "vo_line": "En este pueblo está prohibido mover las piedras que caminan. Están en el llano seco, al sur. Son enormes.",
+   "words": 19,
+   "dur_s": 10.1,
+   "scene": "plain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b01_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 49
+    },
+    {
+     "shot": "b01_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plain",
+     "frames": 49
+    },
+    {
+     "shot": "b01_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 48
+    },
+    {
+     "shot": "b01_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plain",
+     "frames": 48
+    },
+    {
+     "shot": "b01_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 2,
+   "part": 1,
+   "vo_line": "Y cada invierno amanecen en otro sitio, con un rastro detrás, como si hubieran paseado de noche. Nadie las ha visto moverse nunca.",
+   "words": 23,
+   "dur_s": 10.4,
+   "scene": "plain",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b02_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plain",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plain",
+     "frames": 50
+    },
+    {
+     "shot": "b02_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 3,
+   "part": 1,
+   "vo_line": "Hay una apuesta en el bar desde 1962 y el bote ya va por tres mil euros. Los niños les ponen nombre.",
+   "words": 22,
+   "dur_s": 9.2,
+   "scene": "town",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b03_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 45
+    },
+    {
+     "shot": "b03_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 44
+    },
+    {
+     "shot": "b03_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 44
+    },
+    {
+     "shot": "b03_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 44
+    },
+    {
+     "shot": "b03_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 44
+    }
+   ]
+  },
+  {
+   "block": 4,
+   "part": 1,
+   "vo_line": "La más grande se llama la Abuela. A mi abuela no le hace gracia. Pero yo sé hacia dónde van a caminar.",
+   "words": 22,
+   "dur_s": 8.1,
+   "scene": "plain",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "angry",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b04_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b04_s2",
+     "size": "WS",
+     "subject": "Abuela",
+     "desc": "Plano general · Abuela · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b04_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b04_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b04_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plain",
+     "frames": 38
+    }
+   ]
+  },
+  {
+   "block": 5,
+   "part": 1,
+   "vo_line": "No sé explicarlo. Pongo la mano encima y noto un tirón, como un imán flojito. Nunca he fallado.",
+   "words": 18,
+   "dur_s": 8.9,
+   "scene": "plain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b05_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plain",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plain",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 42
+    }
+   ]
+  },
+  {
+   "block": 6,
+   "part": 1,
+   "vo_line": "La abuela Remedios dice que en América hay un llano igual. Allí lo descubrieron: cuando llueve y luego hiela, se forma una capa de hielo finísima.",
+   "words": 26,
+   "dur_s": 11.6,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b06_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 56
+    },
+    {
+     "shot": "b06_s2",
+     "size": "CU",
+     "subject": "Abuela",
+     "desc": "Primer plano · Abuela · town",
+     "frames": 56
+    },
+    {
+     "shot": "b06_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · town",
+     "frames": 56
+    },
+    {
+     "shot": "b06_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 55
+    },
+    {
+     "shot": "b06_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 55
+    }
+   ]
+  },
+  {
+   "block": 7,
+   "part": 1,
+   "vo_line": "El viento la empuja, y el hielo arrastra la piedra. Despacito. Unos metros cada vez. Lola quería ganar la apuesta.",
+   "words": 20,
+   "dur_s": 10.9,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b07_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 53
+    },
+    {
+     "shot": "b07_s2",
+     "size": "MS",
+     "subject": "Lola",
+     "desc": "Plano medio · Lola · town",
+     "frames": 53
+    },
+    {
+     "shot": "b07_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 52
+    },
+    {
+     "shot": "b07_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 52
+    },
+    {
+     "shot": "b07_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 52
+    }
+   ]
+  },
+  {
+   "block": 8,
+   "part": 1,
+   "vo_line": "Así que construimos un escondite en mitad del llano: una caseta de palets con una ventana y la cámara vieja de papá haciendo una foto cada minuto.",
+   "words": 27,
+   "dur_s": 10.1,
+   "scene": "hideout",
+   "chars": [
+    "Teo",
+    "Nico"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b08_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · hideout",
+     "frames": 49
+    },
+    {
+     "shot": "b08_s2",
+     "size": "WS",
+     "subject": "Nico",
+     "desc": "Plano general · Nico · hideout",
+     "frames": 49
+    },
+    {
+     "shot": "b08_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · hideout",
+     "frames": 48
+    },
+    {
+     "shot": "b08_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · hideout",
+     "frames": 48
+    },
+    {
+     "shot": "b08_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · hideout",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 9,
+   "part": 1,
+   "vo_line": "Pasamos tres noches dentro con mantas y chocolate. Pero el alcalde Ordóñez tuvo una idea mejor. \"Si no se mueven solas, las movemos nosotros.\"",
+   "words": 24,
+   "dur_s": 11.2,
+   "scene": "plaza5",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b09_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza5",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s2",
+     "size": "MCU",
+     "subject": "Alcalde",
+     "desc": "Plano medio corto · Alcalde · plaza5",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza5",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza5",
+     "frames": 54
+    },
+    {
+     "shot": "b09_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 53
+    }
+   ]
+  },
+  {
+   "block": 10,
+   "part": 1,
+   "vo_line": "Se llevó a la Abuela con una grúa y la plantó en la plaza como monumento. \"¡La Piedra Viajera! Foto, tres euros.\"",
+   "words": 22,
+   "dur_s": 9.2,
+   "scene": "plaza5",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b10_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza5",
+     "frames": 45
+    },
+    {
+     "shot": "b10_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza5",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza5",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza5",
+     "frames": 44
+    }
+   ]
+  },
+  {
+   "block": 11,
+   "part": 1,
+   "vo_line": "Mi abuela miró el hueco que había quedado en el llano. \"Teo, ¿te has fijado alguna vez hacia dónde caminan todas?\"",
+   "words": 21,
+   "dur_s": 8.0,
+   "scene": "plain",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": true,
+   "shots": [
+    {
+     "shot": "b11_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s2",
+     "size": "MS",
+     "subject": "Abuela",
+     "desc": "Plano medio · Abuela · plain",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plain",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s4",
+     "size": "CU",
+     "subject": "Abuela",
+     "desc": "Primer plano · Abuela · plain",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 38
+    }
+   ]
+  },
+  {
+   "block": 12,
+   "part": 2,
+   "vo_line": "Parte dos. La Abuela en la plaza, y un hueco vacío en el llano.",
+   "words": 14,
+   "dur_s": 6.0,
+   "scene": "plain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": true,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b12_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 48
+    },
+    {
+     "shot": "b12_s2",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 48
+    },
+    {
+     "shot": "b12_s3",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 13,
+   "part": 2,
+   "vo_line": "Miré las fotos de la cámara. Cientos. Y lo vi. Las piedras no paseaban. Se iban colocando. Siglo a siglo.",
+   "words": 20,
+   "dur_s": 10.2,
+   "scene": "aerial",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b13_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · aerial",
+     "frames": 49
+    },
+    {
+     "shot": "b13_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · aerial",
+     "frames": 49
+    },
+    {
+     "shot": "b13_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · aerial",
+     "frames": 49
+    },
+    {
+     "shot": "b13_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · aerial",
+     "frames": 49
+    },
+    {
+     "shot": "b13_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · aerial",
+     "frames": 49
+    }
+   ]
+  },
+  {
+   "block": 14,
+   "part": 2,
+   "vo_line": "Formando una línea curva enorme entre la montaña y el pueblo. Un muro. Esa noche empezó a llover en la montaña. Mucho.",
+   "words": 22,
+   "dur_s": 11.5,
+   "scene": "aerial",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b14_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · aerial",
+     "frames": 56
+    },
+    {
+     "shot": "b14_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · aerial",
+     "frames": 55
+    },
+    {
+     "shot": "b14_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · aerial",
+     "frames": 55
+    },
+    {
+     "shot": "b14_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · aerial",
+     "frames": 55
+    },
+    {
+     "shot": "b14_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · aerial",
+     "frames": 55
+    }
+   ]
+  },
+  {
+   "block": 15,
+   "part": 2,
+   "vo_line": "El agua bajó por el llano directa al hueco donde faltaba la Abuela. Directa al pueblo. La grúa no arrancaba.",
+   "words": 20,
+   "dur_s": 8.5,
+   "scene": "plaza5",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b15_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plaza5",
+     "frames": 41
+    },
+    {
+     "shot": "b15_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza5",
+     "frames": 41
+    },
+    {
+     "shot": "b15_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plaza5",
+     "frames": 41
+    },
+    {
+     "shot": "b15_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 41
+    },
+    {
+     "shot": "b15_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza5",
+     "frames": 40
+    }
+   ]
+  },
+  {
+   "block": 16,
+   "part": 2,
+   "vo_line": "Lola tiró de mi manga: \"Hielo. Necesitamos hielo.\" Hacía un frío terrible. Sacamos todas las mangueras del pueblo y mojamos el camino de la plaza al llano.",
+   "words": 27,
+   "dur_s": 13.0,
+   "scene": "plaza5",
+   "chars": [
+    "Teo",
+    "Lola",
+    "Nico"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b16_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza5",
+     "frames": 63
+    },
+    {
+     "shot": "b16_s2",
+     "size": "WS",
+     "subject": "Lola",
+     "desc": "Plano general · Lola · plaza5",
+     "frames": 63
+    },
+    {
+     "shot": "b16_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plaza5",
+     "frames": 62
+    },
+    {
+     "shot": "b16_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza5",
+     "frames": 62
+    },
+    {
+     "shot": "b16_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza5",
+     "frames": 62
+    }
+   ]
+  },
+  {
+   "block": 17,
+   "part": 2,
+   "vo_line": "En una hora era una pista de hielo fino. Empujamos a la Abuela entre doscientas personas. El viento sopló a nuestro favor.",
+   "words": 22,
+   "dur_s": 9.7,
+   "scene": "plaza5",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b17_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza5",
+     "frames": 47
+    },
+    {
+     "shot": "b17_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plaza5",
+     "frames": 47
+    },
+    {
+     "shot": "b17_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza5",
+     "frames": 47
+    },
+    {
+     "shot": "b17_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plaza5",
+     "frames": 46
+    },
+    {
+     "shot": "b17_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 46
+    }
+   ]
+  },
+  {
+   "block": 18,
+   "part": 2,
+   "vo_line": "Y la piedra se deslizó. Cuesta abajo. Sola. Encajó en el hueco justo cuando llegó el agua. El agua chocó, giró y se fue por el barranco.",
+   "words": 27,
+   "dur_s": 12.6,
+   "scene": "plaza5",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b18_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza5",
+     "frames": 61
+    },
+    {
+     "shot": "b18_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 61
+    },
+    {
+     "shot": "b18_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plaza5",
+     "frames": 60
+    },
+    {
+     "shot": "b18_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plaza5",
+     "frames": 60
+    },
+    {
+     "shot": "b18_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plaza5",
+     "frames": 60
+    }
+   ]
+  },
+  {
+   "block": 19,
+   "part": 2,
+   "vo_line": "El alcalde pagó la apuesta. Tres mil euros. A Lola. A la mañana siguiente, todas las piedras habían vuelto a moverse.",
+   "words": 21,
+   "dur_s": 10.8,
+   "scene": "plaza5",
+   "chars": [
+    "Teo",
+    "Lola",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b19_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · plaza5",
+     "frames": 52
+    },
+    {
+     "shot": "b19_s2",
+     "size": "MS",
+     "subject": "Lola",
+     "desc": "Plano medio · Lola · plaza5",
+     "frames": 52
+    },
+    {
+     "shot": "b19_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · plaza5",
+     "frames": 52
+    },
+    {
+     "shot": "b19_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plaza5",
+     "frames": 52
+    },
+    {
+     "shot": "b19_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · plaza5",
+     "frames": 51
+    }
+   ]
+  },
+  {
+   "block": 20,
+   "part": 2,
+   "vo_line": "Pero esta vez el rastro no iba hacia la montaña. Iba hacia el mar.",
+   "words": 14,
+   "dur_s": 5.9,
+   "scene": "plain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b20_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b20_s2",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b20_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plain",
+     "frames": 28
+    },
+    {
+     "shot": "b20_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 28
+    },
+    {
+     "shot": "b20_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · plain",
+     "frames": 28
+    }
+   ]
+  },
+  {
+   "block": 21,
+   "part": 2,
+   "vo_line": "Y yo, con la mano encima de la Abuela, noté el tirón más fuerte de mi vida.",
+   "words": 17,
+   "dur_s": 6.0,
+   "scene": "plain",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b21_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b21_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b21_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b21_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · plain",
+     "frames": 29
+    },
+    {
+     "shot": "b21_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · plain",
+     "frames": 28
+    }
+   ]
+  }
+ ]
+}
