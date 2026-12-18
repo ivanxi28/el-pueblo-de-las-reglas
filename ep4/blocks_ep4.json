@@ -1,0 +1,975 @@
+{
+ "episode": "ep4",
+ "title": "Prohibido tocar el mar cuando brilla",
+ "blocks": [
+  {
+   "block": 1,
+   "part": 1,
+   "vo_line": "En este pueblo está prohibido tocar el mar cuando brilla. Algunas noches de verano, las olas se encienden de azul.",
+   "words": 20,
+   "dur_s": 8.8,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "angry",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b01_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 43
+    },
+    {
+     "shot": "b01_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · beach",
+     "frames": 42
+    },
+    {
+     "shot": "b01_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 42
+    },
+    {
+     "shot": "b01_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 42
+    },
+    {
+     "shot": "b01_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 42
+    }
+   ]
+  },
+  {
+   "block": 2,
+   "part": 1,
+   "vo_line": "Es lo más bonito que vas a ver en tu vida. Y no puedes tocarlo. Ni con un dedo.",
+   "words": 19,
+   "dur_s": 6.4,
+   "scene": "beach",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b02_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · beach",
+     "frames": 31
+    },
+    {
+     "shot": "b02_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 31
+    },
+    {
+     "shot": "b02_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 31
+    },
+    {
+     "shot": "b02_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 31
+    },
+    {
+     "shot": "b02_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 30
+    }
+   ]
+  },
+  {
+   "block": 3,
+   "part": 1,
+   "vo_line": "Esas noches cierran la playa con una cadena. Los barcos se quedan amarrados.",
+   "words": 13,
+   "dur_s": 6.8,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b03_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · beach",
+     "frames": 33
+    },
+    {
+     "shot": "b03_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 33
+    },
+    {
+     "shot": "b03_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · beach",
+     "frames": 33
+    },
+    {
+     "shot": "b03_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 32
+    },
+    {
+     "shot": "b03_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · beach",
+     "frames": 32
+    }
+   ]
+  },
+  {
+   "block": 4,
+   "part": 1,
+   "vo_line": "Y al perro de Don Ernesto lo atan, porque una vez se escapó a nadar y estuvo tres días brillando. Ahora lo llamamos Bombilla.",
+   "words": 24,
+   "dur_s": 9.9,
+   "scene": "beach",
+   "chars": [
+    "Teo",
+    "DonErnesto",
+    "Bombilla"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b04_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 48
+    },
+    {
+     "shot": "b04_s2",
+     "size": "WS",
+     "subject": "DonErnesto",
+     "desc": "Plano general · DonErnesto · beach",
+     "frames": 48
+    },
+    {
+     "shot": "b04_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · beach",
+     "frames": 48
+    },
+    {
+     "shot": "b04_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 47
+    },
+    {
+     "shot": "b04_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 47
+    }
+   ]
+  },
+  {
+   "block": 5,
+   "part": 1,
+   "vo_line": "Pero yo veo lo que hay debajo de la luz. Para los demás, el agua es solo azul. Yo veo sombras. Grandes.",
+   "words": 22,
+   "dur_s": 8.9,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b05_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · beach",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 43
+    },
+    {
+     "shot": "b05_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 42
+    }
+   ]
+  },
+  {
+   "block": 6,
+   "part": 1,
+   "vo_line": "Que suben cuando el brillo es más fuerte, y bajan cuando se apaga. La abuela Remedios dice que son algas, millones de algas diminutas.",
+   "words": 24,
+   "dur_s": 10.4,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b06_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s2",
+     "size": "CU",
+     "subject": "Abuela",
+     "desc": "Primer plano · Abuela · town",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b06_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 7,
+   "part": 1,
+   "vo_line": "Cuando las tocas, se encienden. Dice que es una alarma. Si un pez se las intenta comer, la luz llama a un pez más grande, que se come al primero.",
+   "words": 30,
+   "dur_s": 11.1,
+   "scene": "town",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b07_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 54
+    },
+    {
+     "shot": "b07_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 53
+    },
+    {
+     "shot": "b07_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 53
+    },
+    {
+     "shot": "b07_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 53
+    },
+    {
+     "shot": "b07_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 53
+    }
+   ]
+  },
+  {
+   "block": 8,
+   "part": 1,
+   "vo_line": "\"Brillan para avisar a alguien\", me dijo. \"No a ti.\" Lola quería nadar en la luz. Le dije que no.",
+   "words": 20,
+   "dur_s": 8.3,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Lola",
+    "Olmedo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b08_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · town",
+     "frames": 40
+    },
+    {
+     "shot": "b08_s2",
+     "size": "WS",
+     "subject": "Lola",
+     "desc": "Plano general · Lola · town",
+     "frames": 40
+    },
+    {
+     "shot": "b08_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · town",
+     "frames": 40
+    },
+    {
+     "shot": "b08_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 40
+    },
+    {
+     "shot": "b08_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 39
+    }
+   ]
+  },
+  {
+   "block": 9,
+   "part": 1,
+   "vo_line": "Pero podíamos verla de cerca. Así que construimos una barca con fondo de cristal: la puerta de la ducha de casa, mucha silicona y dos remos del trastero.",
+   "words": 28,
+   "dur_s": 12.4,
+   "scene": "beach",
+   "chars": [
+    "Teo",
+    "Nico"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b09_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 60
+    },
+    {
+     "shot": "b09_s2",
+     "size": "MCU",
+     "subject": "Nico",
+     "desc": "Plano medio corto · Nico · beach",
+     "frames": 60
+    },
+    {
+     "shot": "b09_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 60
+    },
+    {
+     "shot": "b09_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 59
+    },
+    {
+     "shot": "b09_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 59
+    }
+   ]
+  },
+  {
+   "block": 10,
+   "part": 1,
+   "vo_line": "Por debajo se veía el mar encendido como un cielo de estrellas. El alcalde Ordóñez vio la barca y alquiló veinte iguales.",
+   "words": 22,
+   "dur_s": 9.2,
+   "scene": "beach",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b10_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · beach",
+     "frames": 45
+    },
+    {
+     "shot": "b10_s2",
+     "size": "CU",
+     "subject": "Alcalde",
+     "desc": "Primer plano · Alcalde · beach",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 44
+    },
+    {
+     "shot": "b10_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 44
+    }
+   ]
+  },
+  {
+   "block": 11,
+   "part": 1,
+   "vo_line": "\"La Noche Azul. Paseo mágico, quince euros.\" Y para que brillara más, dio a cada barca un palo para remover el agua.",
+   "words": 22,
+   "dur_s": 9.6,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b11_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · beach",
+     "frames": 46
+    },
+    {
+     "shot": "b11_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 46
+    },
+    {
+     "shot": "b11_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · beach",
+     "frames": 46
+    },
+    {
+     "shot": "b11_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 46
+    },
+    {
+     "shot": "b11_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · beach",
+     "frames": 46
+    }
+   ]
+  },
+  {
+   "block": 12,
+   "part": 1,
+   "vo_line": "La abuela no vino. Solo me preguntó desde la puerta: \"Teo, si la luz es una alarma… ¿quién la va a escuchar esta noche?\"",
+   "words": 24,
+   "dur_s": 10.3,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela",
+    "Olmedo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": true,
+   "shots": [
+    {
+     "shot": "b12_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b12_s2",
+     "size": "WS",
+     "subject": "Abuela",
+     "desc": "Plano general · Abuela · town",
+     "frames": 50
+    },
+    {
+     "shot": "b12_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · town",
+     "frames": 49
+    },
+    {
+     "shot": "b12_s4",
+     "size": "POV",
+     "subject": "Abuela",
+     "desc": "Plano subjetivo (lo que ve Teo) · Abuela · town",
+     "frames": 49
+    },
+    {
+     "shot": "b12_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 49
+    }
+   ]
+  },
+  {
+   "block": 13,
+   "part": 2,
+   "vo_line": "Parte dos. Veinte barcas en el mar encendido, y algo escuchando debajo.",
+   "words": 12,
+   "dur_s": 7.3,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": true,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b13_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 59
+    },
+    {
+     "shot": "b13_s2",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 58
+    },
+    {
+     "shot": "b13_s3",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 58
+    }
+   ]
+  },
+  {
+   "block": 14,
+   "part": 2,
+   "vo_line": "Veinte barcas. Doscientos palos removiendo el agua. El mar se encendió como nunca. La gente aplaudía. Y debajo de nosotros, las sombras empezaron a subir.",
+   "words": 25,
+   "dur_s": 13.7,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b14_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 66
+    },
+    {
+     "shot": "b14_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 66
+    },
+    {
+     "shot": "b14_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · town",
+     "frames": 66
+    },
+    {
+     "shot": "b14_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · town",
+     "frames": 66
+    },
+    {
+     "shot": "b14_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 65
+    }
+   ]
+  },
+  {
+   "block": 15,
+   "part": 2,
+   "vo_line": "No eran peces. Eran demasiado largas. Demasiado lentas. Y miraban hacia arriba, hacia la luz. Grité que dejaran de remover. Era tarde.",
+   "words": 22,
+   "dur_s": 11.5,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b15_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · beach",
+     "frames": 56
+    },
+    {
+     "shot": "b15_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 55
+    },
+    {
+     "shot": "b15_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · beach",
+     "frames": 55
+    },
+    {
+     "shot": "b15_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 55
+    },
+    {
+     "shot": "b15_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · beach",
+     "frames": 55
+    }
+   ]
+  },
+  {
+   "block": 16,
+   "part": 2,
+   "vo_line": "Lola había metido la mano en el agua. Solo un segundo. La sacó brillando, muerta de risa. Volvimos a la orilla sin hablar.",
+   "words": 23,
+   "dur_s": 10.1,
+   "scene": "beach",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b16_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s2",
+     "size": "WS",
+     "subject": "Lola",
+     "desc": "Plano general · Lola · beach",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · beach",
+     "frames": 48
+    },
+    {
+     "shot": "b16_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 48
+    },
+    {
+     "shot": "b16_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · beach",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 17,
+   "part": 2,
+   "vo_line": "Las sombras nos siguieron hasta la arena. Luego se fueron. Eso pensé.",
+   "words": 12,
+   "dur_s": 6.0,
+   "scene": "beach",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b17_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · beach",
+     "frames": 29
+    },
+    {
+     "shot": "b17_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · beach",
+     "frames": 29
+    },
+    {
+     "shot": "b17_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · beach",
+     "frames": 29
+    },
+    {
+     "shot": "b17_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · beach",
+     "frames": 29
+    },
+    {
+     "shot": "b17_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · beach",
+     "frames": 28
+    }
+   ]
+  },
+  {
+   "block": 18,
+   "part": 2,
+   "vo_line": "A la mañana siguiente, todas las casas de la gente que había tocado el agua tenían una mano azul brillando en la puerta. Mojada.",
+   "words": 24,
+   "dur_s": 9.7,
+   "scene": "doors",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b18_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · doors",
+     "frames": 47
+    },
+    {
+     "shot": "b18_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · doors",
+     "frames": 47
+    },
+    {
+     "shot": "b18_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · doors",
+     "frames": 47
+    },
+    {
+     "shot": "b18_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · doors",
+     "frames": 46
+    },
+    {
+     "shot": "b18_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · doors",
+     "frames": 46
+    }
+   ]
+  },
+  {
+   "block": 19,
+   "part": 2,
+   "vo_line": "Del lado de fuera. Fui a mirar la nuestra. Había dos. Una era pequeña, del tamaño de la de Lola. La otra tenía seis dedos.",
+   "words": 25,
+   "dur_s": 10.1,
+   "scene": "doors",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b19_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · doors",
+     "frames": 49
+    },
+    {
+     "shot": "b19_s2",
+     "size": "MS",
+     "subject": "Lola",
+     "desc": "Plano medio · Lola · doors",
+     "frames": 49
+    },
+    {
+     "shot": "b19_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · doors",
+     "frames": 48
+    },
+    {
+     "shot": "b19_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · doors",
+     "frames": 48
+    },
+    {
+     "shot": "b19_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · doors",
+     "frames": 48
+    }
+   ]
+  }
+ ]
+}
