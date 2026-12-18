@@ -1,0 +1,1028 @@
+{
+ "episode": "ep2",
+ "title": "Prohibido patinar cuando el lago canta",
+ "blocks": [
+  {
+   "block": 1,
+   "part": 1,
+   "vo_line": "En este pueblo está prohibido patinar cuando el lago canta. En invierno se congela entero, y algunas noches empieza a sonar. Piu, piu, piu.",
+   "words": 24,
+   "dur_s": 12.0,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "angry",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b01_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b01_s2",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b01_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b01_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · lake",
+     "frames": 57
+    },
+    {
+     "shot": "b01_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 57
+    }
+   ]
+  },
+  {
+   "block": 2,
+   "part": 1,
+   "vo_line": "Como una película de naves espaciales. Cuando canta, nadie pisa el hielo. Los patines se guardan en el ayuntamiento, bajo llave.",
+   "words": 21,
+   "dur_s": 10.8,
+   "scene": "school",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b02_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · school",
+     "frames": 52
+    },
+    {
+     "shot": "b02_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · school",
+     "frames": 52
+    },
+    {
+     "shot": "b02_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · school",
+     "frames": 52
+    },
+    {
+     "shot": "b02_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · school",
+     "frames": 52
+    },
+    {
+     "shot": "b02_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · school",
+     "frames": 51
+    }
+   ]
+  },
+  {
+   "block": 3,
+   "part": 1,
+   "vo_line": "La escuela tiene un \"termómetro de canciones\" en la pared. Y Don Ernesto jura que una vez el lago cantó su canción favorita.",
+   "words": 23,
+   "dur_s": 10.0,
+   "scene": "school",
+   "chars": [
+    "Teo",
+    "DonErnesto"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b03_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · school",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s2",
+     "size": "MS",
+     "subject": "DonErnesto",
+     "desc": "Plano medio · DonErnesto · school",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · school",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · school",
+     "frames": 48
+    },
+    {
+     "shot": "b03_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · school",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 4,
+   "part": 1,
+   "vo_line": "Nadie le cree. Pero yo entiendo lo que canta. No son palabras. Es más bien… un estado de ánimo.",
+   "words": 19,
+   "dur_s": 8.4,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "angry",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b04_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · lake",
+     "frames": 41
+    },
+    {
+     "shot": "b04_s2",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 41
+    },
+    {
+     "shot": "b04_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · lake",
+     "frames": 40
+    },
+    {
+     "shot": "b04_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 40
+    },
+    {
+     "shot": "b04_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 40
+    }
+   ]
+  },
+  {
+   "block": 5,
+   "part": 1,
+   "vo_line": "Cuando está tranquilo, suena como una nana. Cuando tiene miedo, suena como ahora. La abuela Remedios dice que no es magia.",
+   "words": 21,
+   "dur_s": 10.3,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b05_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · town",
+     "frames": 50
+    },
+    {
+     "shot": "b05_s2",
+     "size": "MCU",
+     "subject": "Abuela",
+     "desc": "Plano medio corto · Abuela · town",
+     "frames": 50
+    },
+    {
+     "shot": "b05_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · town",
+     "frames": 49
+    },
+    {
+     "shot": "b05_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · town",
+     "frames": 49
+    },
+    {
+     "shot": "b05_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 49
+    }
+   ]
+  },
+  {
+   "block": 6,
+   "part": 1,
+   "vo_line": "Cuando el hielo se agrieta, el sonido corre por dentro como por un cable. Los sonidos agudos llegan antes que los graves, y por eso suena a láser.",
+   "words": 28,
+   "dur_s": 11.3,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b06_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · lake",
+     "frames": 55
+    },
+    {
+     "shot": "b06_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b06_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b06_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b06_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 54
+    }
+   ]
+  },
+  {
+   "block": 7,
+   "part": 1,
+   "vo_line": "Pasa en lagos de verdad, en Suecia, en Canadá… Aunque luego añade: \"El nuestro canta mejor.\" Lola nunca ha patinado.",
+   "words": 20,
+   "dur_s": 10.6,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b07_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 51
+    },
+    {
+     "shot": "b07_s2",
+     "size": "MS",
+     "subject": "Lola",
+     "desc": "Plano medio · Lola · town",
+     "frames": 51
+    },
+    {
+     "shot": "b07_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 51
+    },
+    {
+     "shot": "b07_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 51
+    },
+    {
+     "shot": "b07_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 8,
+   "part": 1,
+   "vo_line": "Ni una vez en ocho años. Así que le construí algo mejor: un trineo con vela. Tablas del granero, tres esquís viejos y la sábana de flores de la abuela.",
+   "words": 30,
+   "dur_s": 12.9,
+   "scene": "race",
+   "chars": [
+    "Teo",
+    "Abuela",
+    "Nico"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b08_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · race",
+     "frames": 62
+    },
+    {
+     "shot": "b08_s2",
+     "size": "WS",
+     "subject": "Abuela",
+     "desc": "Plano general · Abuela · race",
+     "frames": 62
+    },
+    {
+     "shot": "b08_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · race",
+     "frames": 62
+    },
+    {
+     "shot": "b08_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · race",
+     "frames": 62
+    },
+    {
+     "shot": "b08_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · race",
+     "frames": 62
+    }
+   ]
+  },
+  {
+   "block": 9,
+   "part": 1,
+   "vo_line": "Con viento, vuela. El alcalde Ordóñez vio el trineo y tuvo una idea. \"La Gran Carrera del Lago.\" Premio: mil euros. Entrada: cinco.",
+   "words": 23,
+   "dur_s": 13.0,
+   "scene": "race",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b09_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · race",
+     "frames": 63
+    },
+    {
+     "shot": "b09_s2",
+     "size": "MCU",
+     "subject": "Alcalde",
+     "desc": "Plano medio corto · Alcalde · race",
+     "frames": 63
+    },
+    {
+     "shot": "b09_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · race",
+     "frames": 62
+    },
+    {
+     "shot": "b09_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · race",
+     "frames": 62
+    },
+    {
+     "shot": "b09_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · race",
+     "frames": 62
+    }
+   ]
+  },
+  {
+   "block": 10,
+   "part": 1,
+   "vo_line": "Eligió la noche más fría del año, cuando el hielo es más grueso. Y cuando el lago, por primera vez en diez años, no había cantado en toda la semana.",
+   "words": 30,
+   "dur_s": 10.4,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b10_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · lake",
+     "frames": 50
+    },
+    {
+     "shot": "b10_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 50
+    },
+    {
+     "shot": "b10_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 50
+    },
+    {
+     "shot": "b10_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 50
+    },
+    {
+     "shot": "b10_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 50
+    }
+   ]
+  },
+  {
+   "block": 11,
+   "part": 1,
+   "vo_line": "La abuela me miró por encima de las gafas. \"Teo, ¿alguna vez has escuchado la canción entera?\"",
+   "words": 17,
+   "dur_s": 8.0,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": true,
+   "shots": [
+    {
+     "shot": "b11_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s2",
+     "size": "MS",
+     "subject": "Abuela",
+     "desc": "Plano medio · Abuela · town",
+     "frames": 39
+    },
+    {
+     "shot": "b11_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s4",
+     "size": "CU",
+     "subject": "Abuela",
+     "desc": "Primer plano · Abuela · town",
+     "frames": 38
+    },
+    {
+     "shot": "b11_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 38
+    }
+   ]
+  },
+  {
+   "block": 12,
+   "part": 2,
+   "vo_line": "Parte dos. La noche más fría del año, el lago llevaba una semana en silencio.",
+   "words": 15,
+   "dur_s": 8.0,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "neutral",
+   "recap": true,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b12_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 64
+    },
+    {
+     "shot": "b12_s2",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 64
+    },
+    {
+     "shot": "b12_s3",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 64
+    }
+   ]
+  },
+  {
+   "block": 13,
+   "part": 2,
+   "vo_line": "Treinta trineos en la salida. Lola delante, con su conejo de peluche atado a la vela. Disparo. Salimos.",
+   "words": 18,
+   "dur_s": 9.5,
+   "scene": "race",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b13_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · race",
+     "frames": 46
+    },
+    {
+     "shot": "b13_s2",
+     "size": "MCU",
+     "subject": "Lola",
+     "desc": "Plano medio corto · Lola · race",
+     "frames": 46
+    },
+    {
+     "shot": "b13_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · race",
+     "frames": 46
+    },
+    {
+     "shot": "b13_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · race",
+     "frames": 45
+    },
+    {
+     "shot": "b13_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · race",
+     "frames": 45
+    }
+   ]
+  },
+  {
+   "block": 14,
+   "part": 2,
+   "vo_line": "A mitad del lago, empezó a cantar. Pero no era una nana. Ni era miedo. Era una sola nota, larga, repetida. Y la entendí.",
+   "words": 24,
+   "dur_s": 12.1,
+   "scene": "lake",
+   "chars": [
+    "Teo",
+    "Polvora"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b14_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b14_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b14_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b14_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 58
+    },
+    {
+     "shot": "b14_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 58
+    }
+   ]
+  },
+  {
+   "block": 15,
+   "part": 2,
+   "vo_line": "No era \"no piséis el hielo\". Era \"salid ya\". El hielo crujió detrás de nosotros. Una grieta enorme, como un rayo, cruzando el lago de lado a lado.",
+   "words": 28,
+   "dur_s": 12.5,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b15_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · lake",
+     "frames": 60
+    },
+    {
+     "shot": "b15_s2",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 60
+    },
+    {
+     "shot": "b15_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · lake",
+     "frames": 60
+    },
+    {
+     "shot": "b15_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 60
+    },
+    {
+     "shot": "b15_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · lake",
+     "frames": 60
+    }
+   ]
+  },
+  {
+   "block": 16,
+   "part": 2,
+   "vo_line": "Grité. Nadie me oía. Así que giré la vela, enganché la cuerda al trineo de los gemelos Ruiz, y ellos al siguiente, y al siguiente.",
+   "words": 25,
+   "dur_s": 10.1,
+   "scene": "race",
+   "chars": [
+    "Teo",
+    "Gemelos"
+   ],
+   "expr": "scared",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b16_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · race",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s2",
+     "size": "WS",
+     "subject": "Gemelos",
+     "desc": "Plano general · Gemelos · race",
+     "frames": 49
+    },
+    {
+     "shot": "b16_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · race",
+     "frames": 48
+    },
+    {
+     "shot": "b16_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · race",
+     "frames": 48
+    },
+    {
+     "shot": "b16_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · race",
+     "frames": 48
+    }
+   ]
+  },
+  {
+   "block": 17,
+   "part": 2,
+   "vo_line": "Una cadena de treinta trineos tirados por la sábana de flores de la abuela. Llegamos a la orilla justo cuando el lago se abrió por la mitad.",
+   "words": 27,
+   "dur_s": 9.9,
+   "scene": "race",
+   "chars": [
+    "Teo",
+    "Abuela"
+   ],
+   "expr": "neutral",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b17_s1",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · race",
+     "frames": 48
+    },
+    {
+     "shot": "b17_s2",
+     "size": "MCU",
+     "subject": "Abuela",
+     "desc": "Plano medio corto · Abuela · race",
+     "frames": 48
+    },
+    {
+     "shot": "b17_s3",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · race",
+     "frames": 48
+    },
+    {
+     "shot": "b17_s4",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · race",
+     "frames": 47
+    },
+    {
+     "shot": "b17_s5",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · race",
+     "frames": 47
+    }
+   ]
+  },
+  {
+   "block": 18,
+   "part": 2,
+   "vo_line": "Y del agua negra salió algo. Un ojo. Grande como la fuente de la plaza. Nos miró. Parpadeó. Y se hundió despacio.",
+   "words": 22,
+   "dur_s": 11.2,
+   "scene": "lake",
+   "chars": [
+    "Teo"
+   ],
+   "expr": "surprised",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b18_s1",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b18_s2",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b18_s3",
+     "size": "WS",
+     "subject": "Teo",
+     "desc": "Plano general · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b18_s4",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 54
+    },
+    {
+     "shot": "b18_s5",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 53
+    }
+   ]
+  },
+  {
+   "block": 19,
+   "part": 2,
+   "vo_line": "Todos se salvaron. El alcalde devolvió las entradas. Bueno, la mitad. Esa noche el lago volvió a cantar. Una canción nueva. Corta.",
+   "words": 22,
+   "dur_s": 12.8,
+   "scene": "town",
+   "chars": [
+    "Teo",
+    "Alcalde",
+    "Fermin"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b19_s1",
+     "size": "HIGH",
+     "subject": "Teo",
+     "desc": "Picado · Teo · town",
+     "frames": 62
+    },
+    {
+     "shot": "b19_s2",
+     "size": "MS",
+     "subject": "Alcalde",
+     "desc": "Plano medio · Alcalde · town",
+     "frames": 62
+    },
+    {
+     "shot": "b19_s3",
+     "size": "INSERT",
+     "subject": "Teo",
+     "desc": "Plano detalle · Teo · town",
+     "frames": 61
+    },
+    {
+     "shot": "b19_s4",
+     "size": "CU",
+     "subject": "Teo",
+     "desc": "Primer plano · Teo · town",
+     "frames": 61
+    },
+    {
+     "shot": "b19_s5",
+     "size": "OTS",
+     "subject": "Teo",
+     "desc": "Por encima del hombro · Teo · town",
+     "frames": 61
+    }
+   ]
+  },
+  {
+   "block": 20,
+   "part": 2,
+   "vo_line": "De cuatro notas. Lola dice que es mi nombre. Creo que tiene razón.",
+   "words": 13,
+   "dur_s": 6.9,
+   "scene": "lake",
+   "chars": [
+    "Teo",
+    "Lola"
+   ],
+   "expr": "happy",
+   "recap": false,
+   "cliffhanger": false,
+   "shots": [
+    {
+     "shot": "b20_s1",
+     "size": "LOW",
+     "subject": "Teo",
+     "desc": "Contrapicado · Teo · lake",
+     "frames": 34
+    },
+    {
+     "shot": "b20_s2",
+     "size": "WS",
+     "subject": "Lola",
+     "desc": "Plano general · Lola · lake",
+     "frames": 33
+    },
+    {
+     "shot": "b20_s3",
+     "size": "MCU",
+     "subject": "Teo",
+     "desc": "Plano medio corto · Teo · lake",
+     "frames": 33
+    },
+    {
+     "shot": "b20_s4",
+     "size": "POV",
+     "subject": "Teo",
+     "desc": "Plano subjetivo (lo que ve Teo) · Teo · lake",
+     "frames": 33
+    },
+    {
+     "shot": "b20_s5",
+     "size": "MS",
+     "subject": "Teo",
+     "desc": "Plano medio · Teo · lake",
+     "frames": 33
+    }
+   ]
+  }
+ ]
+}
