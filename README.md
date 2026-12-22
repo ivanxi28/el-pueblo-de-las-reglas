@@ -52,6 +52,10 @@ render_all.bat                             :: todos los episodios
 
 Los archivos `.blend`, los fotogramas y los vídeos renderizados no están en el repositorio porque ocupan cientos de MB; se generan con los scripts.
 
+## Vigilante de virales
+
+La carpeta [`vigilante-virales/`](vigilante-virales/) contiene el agente de IA que analiza cada día los vídeos virales para elegir mejores ganchos y formatos.
+
 ## Autor
 
 Iván Jiménez Ruiz · [LinkedIn](https://www.linkedin.com/in/iv%C3%A1n-jim%C3%A9nez-ruiz-a1771226a)

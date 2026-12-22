@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Vigilante de virales</title>
+<meta name="claude:search" content="Panel diario de tendencias virales en TikTok y YouTube: nicho, gancho, estado y evolución de cada formato, con predicciones que se comprueban y lecciones aprendidas. Fondo verde oscuro con acentos lima y coral.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071d19);--ink:light-dark(#10231f,#e8f3ea);--soft:light-dark(#52645f,#a5bbb3);--line:light-dark(#cfdad5,#26443d);--bad:light-dark(#b8341f,#ff8a76);--ok:light-dark(#00664f,#b9e07a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:#00463c;color:#fff;padding:36px 0 28px}.w{max-width:1240px;margin:auto;padding:0 20px}
+h1,h2,h3,.n{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,50px);max-width:22ch}h2{font-size:30px;margin:44px 0 6px}h3{font-size:20px}
+header p{color:#e6f5c8;max-width:68ch;margin:14px 0 24px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-top:1px solid #4d8278;padding-top:18px}.n{font-size:36px;color:#e6f5c8}.figs span{font-size:14px}
+.sub,small{color:var(--soft);font-size:14px}.sub{margin:0 0 14px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:22px;cursor:pointer}button[aria-pressed=true]{background:#00463c;color:#e6f5c8}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+article{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 32px}
+.st{font-weight:600;font-size:14px}.cayendo,.muerta,.fallada{color:var(--bad)}.subiendo,.acertada{color:var(--ok)}
+q{font-weight:600}article p{margin:6px 0}a{color:inherit;overflow-wrap:anywhere}
+.bar{height:10px;background:var(--line);margin-top:6px}.bar i{display:block;height:100%;background:#ff6f59}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{padding:40px 0}
+</style></head><body>
+<header><div class="w"><h1 id="titular">Vigilante de virales</h1><p id="resumen">Cargando la última ronda…</p><div class="figs" id="figs"></div></div></header>
+<main class="w">
+<section><h2>Tendencias vigiladas</h2><p class="sub">La barra compara cuántos creadores la publicaron en los últimos 7 días medidos.</p><nav id="filtros"></nav><div id="tendencias"></div></section>
+<section><h2>Predicciones</h2><p class="sub">Cada una tiene fecha de examen. Al llegar, se marca acertada o fallada y el fallo se convierte en lección.</p><div id="predicciones"></div></section>
+<section><h2>Lo aprendido</h2><p class="sub">Reglas que se aplican en la siguiente ronda, con su prueba.</p><div id="lecciones"></div></section>
+<section><h2>Historial de rondas</h2><div id="rondas"></div></section>
+</main><footer class="w"><small>Las vistas y los creadores son cifras publicadas por las fuentes enlazadas, no medidas por nosotros.</small></footer>
+<script>{
+const $=i=>document.getElementById(i),D={tendencias:[],predicciones:[],lecciones:[],rondas:[]};let filtro='todas';
+const e=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const num=v=>typeof v=='number'?v.toLocaleString('es-ES'):'sin dato';
+const link=(u,t)=>/^https:\/\//.test(u||'')?`<a href="${e(u)}">${e(t)}</a>`:e(t);
+const fecha=(a,k)=>[...a].sort((x,y)=>String(y[k]).localeCompare(String(x[k])));
+const vacio='<p>Todavía no hay datos.</p>';
+function pinta(){
+ const r=fecha(D.rondas,'fecha')[0],T=D.tendencias,P=D.predicciones,ex=P.filter(p=>p.estado!='pendiente'&&p.estado!='anulada'),ok=ex.filter(p=>p.estado=='acertada').length;
+ if(r){$('titular').textContent=r.titular;$('resumen').textContent=r.fecha+'. '+r.resumen}
+ $('figs').innerHTML=[[T.length,'tendencias vigiladas'],[T.filter(t=>t.estado=='subiendo').length,'subiendo ahora'],[P.filter(p=>p.estado=='pendiente').length,'predicciones por comprobar'],[ex.length?ok+' de '+ex.length:'Aún ninguna','predicciones acertadas']].map(([a,b])=>`<div><div class="n">${e(a)}</div><span>${e(b)}</span></div>`).join('');
+ $('filtros').innerHTML=['todas','subiendo','pico','cayendo','muerta'].map(f=>`<button data-f="${f}" aria-pressed="${f==filtro}">${f[0].toUpperCase()+f.slice(1)}</button>`).join('');
+ const max=Math.max(1,...T.map(t=>t.creadores7d||0));
+ $('tendencias').innerHTML=T.filter(t=>filtro=='todas'||t.estado==filtro).sort((a,b)=>(b.creadores7d||0)-(a.creadores7d||0)).map(t=>`<article><div><h3>${link(t.url,t.nombre)}</h3><span class="st ${e(t.estado)}">${e(t.estado)}</span> <small>${e(t.nicho)}, vista desde ${e(t.primera)}</small><p>${t.medida?e(t.medida)+'</p>':`${num(t.creadores7d)} creadores en 7 días${typeof t.vistas=='number'?', '+num(t.vistas)+' vistas en total':''}</p><div class="bar"><i style="width:${(t.creadores7d||0)/max*100}%"></i></div>`}</div><div><p>Gancho: <q>${e(t.gancho)}</q></p><p>${e(t.formato)}</p><p><b>Lectura:</b> ${e(t.lectura)}</p><p><b>Para tus canales:</b> ${e(t.encaje)}</p><small>${(t.ejemplos||[]).map(x=>link(x.url,x.autor+' ('+num(x.vistas)+')')).join(' · ')}</small></div></article>`).join('')||vacio;
+ $('predicciones').innerHTML=fecha(P,'revisar').map(p=>`<article><div><span class="st ${e(p.estado)}">${e(p.estado)}</span><p>${e(p.texto)}</p></div><div><p>Confianza ${e(p.confianza)} %. Hecha el ${e(p.fecha)}, examen el ${e(p.revisar)}.</p><p>${e(p.resultado||p.motivo)}</p></div></article>`).join('')||vacio;
+ $('lecciones').innerHTML=fecha(D.lecciones,'fecha').map(l=>`<article><div><h3>${e(l.regla)}</h3><small>Confianza ${e(l.confianza)}, ${e(l.fecha)}</small></div><div><p>${e(l.prueba)}</p><small>${link(l.url,l.fuente||'')}</small></div></article>`).join('')||vacio;
+ $('rondas').innerHTML=fecha(D.rondas,'fecha').map(x=>`<article><div><h3>${e(x.fecha)}</h3></div><div><p>${e(x.titular)}</p><small>${e(x.limites)}</small></div></article>`).join('')||vacio;
+}
+$('filtros').addEventListener('click',v=>{const b=v.target.closest('button');if(b){filtro=b.dataset.f;pinta();$('filtros').querySelector(`[data-f=${filtro}]`).focus()}});
+(async()=>{const mal=()=>{$('resumen').textContent='No se han podido cargar los datos. Abre la página con tu sesión de Claude iniciada.'};const t=setTimeout(mal,10000);
+ const db=await window.claude?.use?.('db');if(!db){clearTimeout(t);return mal()}
+ for(const k of Object.keys(D))db.collection(k).onSnapshot(s=>{clearTimeout(t);D[k]=s.docs.map(d=>d.data());pinta()},mal)})();
+}</script></body></html>
